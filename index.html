@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Raesibe Precious Mamosebo — Media Kit 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+img{display:block;max-width:100%}
+a{text-decoration:none;color:inherit}
+
+:root{
+  --gold:    #A8822A;
+  --gold-b:  #C49A35;
+  --gold-l:  #D4AE55;
+  --gold-p:  #EDD98A;
+  --gold-w:  #F5ECD0;
+  --gold-dk: #6B5218;
+  --gold-cr: #FAF3E0;
+  --white:   #FFFFFF;
+  --cream:   #FDFAF3;
+  --rule:    #EDE3C8;
+  --text:    #3A2E1A;
+  --muted:   #7A6840;
+  --ff-d:'Cormorant Garamond',serif;
+  --ff-b:'DM Sans',sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+
+body{font-family:var(--ff-b);background:var(--white);color:var(--text);overflow-x:hidden}
+
+/* ── NAV ── */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:200;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:1.1rem 3.5rem;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(16px);
+  border-bottom:1px solid var(--rule);
+  transition:box-shadow .3s;
+}
+nav.scrolled{box-shadow:0 2px 28px rgba(168,130,42,.1)}
+.nav-logo{font-family:var(--ff-d);font-size:1.3rem;font-weight:600;color:var(--gold);letter-spacing:.04em}
+.nav-links{display:flex;gap:2.2rem;list-style:none}
+.nav-links a{font-size:.65rem;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);transition:color .2s}
+.nav-links a:hover{color:var(--gold)}
+.nav-cta{padding:.52rem 1.4rem;background:var(--gold);color:var(--white);font-size:.63rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;transition:background .2s,transform .2s}
+.nav-cta:hover{background:var(--gold-b);transform:translateY(-1px)}
+
+/* ── HERO ── */
+#hero{min-height:100vh;display:grid;grid-template-columns:1fr 1fr;padding-top:72px;overflow:hidden}
+.hero-img-col{position:relative;background:var(--gold-cr);overflow:hidden}
+.hero-img-col img{width:100%;height:100%;object-fit:cover;object-position:center top;transition:transform 8s var(--ease)}
+.hero-img-col:hover img{transform:scale(1.04)}
+.hero-img-overlay{position:absolute;inset:0;background:linear-gradient(to right,transparent 55%,var(--white))}
+.hero-img-col::after{content:'';position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--gold)}
+.hero-text-col{display:flex;flex-direction:column;justify-content:center;padding:5rem 4rem 5rem 3.5rem}
+.hero-eyebrow{font-size:.6rem;font-weight:600;letter-spacing:.35em;text-transform:uppercase;color:var(--gold-b);margin-bottom:1.6rem;opacity:0;animation:fadeUp .7s var(--ease) .1s forwards}
+.hero-name{font-family:var(--ff-d);font-size:clamp(2.8rem,5vw,4.4rem);font-weight:300;line-height:1.05;margin-bottom:1.4rem;opacity:0;animation:fadeUp .8s var(--ease) .25s forwards}
+.hero-name em{font-style:italic;color:var(--gold);display:block}
+.hero-subtitle{font-size:.75rem;font-weight:400;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:2rem;opacity:0;animation:fadeUp .7s var(--ease) .4s forwards}
+.hero-pills{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:2.5rem;opacity:0;animation:fadeUp .7s var(--ease) .55s forwards}
+.pill{padding:.38rem 1rem;background:var(--gold-w);border:1px solid var(--gold-p);font-size:.6rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-dk);border-radius:100px}
+.hero-voice{font-size:.75rem;color:var(--muted);font-style:italic;margin-bottom:2.5rem;opacity:0;animation:fadeUp .7s var(--ease) .65s forwards}
+.hero-btns{display:flex;gap:1rem;opacity:0;animation:fadeUp .7s var(--ease) .75s forwards}
+.btn-primary{padding:.75rem 2rem;background:var(--gold);color:var(--white);font-size:.65rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;transition:background .2s,transform .2s}
+.btn-primary:hover{background:var(--gold-b);transform:translateY(-2px)}
+.btn-outline{padding:.75rem 2rem;border:1.5px solid var(--gold);color:var(--gold);font-size:.65rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;transition:background .2s,color .2s,transform .2s}
+.btn-outline:hover{background:var(--gold);color:var(--white);transform:translateY(-2px)}
+
+/* ── STATS BAR ── */
+#stats{display:grid;grid-template-columns:repeat(6,1fr);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);background:var(--white)}
+.stat{padding:1.8rem 1rem;text-align:center;border-right:1px solid var(--rule)}
+.stat:last-child{border-right:none}
+.stat-val{font-family:var(--ff-d);font-size:1.9rem;font-weight:600;color:var(--gold);line-height:1;margin-bottom:.3rem}
+.stat-lbl{font-size:.57rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+
+/* ── GALLERY ── */
+#gallery{padding:5rem 0;background:var(--cream);overflow:hidden;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.gallery-header{text-align:center;margin-bottom:3rem;padding:0 3.5rem}
+.gallery-header .eyebrow{font-size:.6rem;font-weight:600;letter-spacing:.35em;text-transform:uppercase;color:var(--gold);margin-bottom:.6rem}
+.gallery-header h2{font-family:var(--ff-d);font-size:2.4rem;font-weight:300;color:var(--text)}
+.gallery-header h2 em{font-style:italic;color:var(--gold)}
+
+.marquee-wrap{display:flex;flex-direction:column;gap:1.2rem;overflow:hidden}
+.marquee-track{display:flex;gap:1.2rem;width:max-content}
+.marquee-track.ltr{animation:scrollLTR 28s linear infinite}
+.marquee-track.rtl{animation:scrollRTL 28s linear infinite}
+.marquee-track:hover{animation-play-state:paused}
+
+.gallery-card{
+  width:280px;height:340px;flex-shrink:0;
+  position:relative;overflow:hidden;
+  border:1px solid var(--rule);
+  background:var(--gold-w);
+}
+.gallery-card img{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease)}
+.gallery-card:hover img{transform:scale(1.06)}
+
+/* Placeholder card styling */
+.gallery-placeholder{
+  width:100%;height:100%;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  background:linear-gradient(135deg,var(--gold-w),var(--gold-cr));
+  border:2px dashed var(--gold-p);
+  gap:1rem;padding:1.5rem;text-align:center;
+}
+.ph-num{
+  width:52px;height:52px;border-radius:50%;
+  background:var(--gold);color:var(--white);
+  display:flex;align-items:center;justify-content:center;
+  font-family:var(--ff-d);font-size:1.4rem;font-weight:600;
+}
+.ph-label{font-size:.7rem;font-weight:500;letter-spacing:.1em;color:var(--gold-dk);line-height:1.5}
+.ph-hint{font-size:.62rem;color:var(--muted);font-style:italic}
+
+/* gold shimmer on hover */
+.gallery-card::after{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(135deg,transparent 40%,rgba(201,168,76,.12));
+  opacity:0;transition:opacity .3s;
+}
+.gallery-card:hover::after{opacity:1}
+
+@keyframes scrollLTR{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+@keyframes scrollRTL{0%{transform:translateX(-50%)}100%{transform:translateX(0)}}
+
+/* ── SECTIONS ── */
+section{padding:6rem 3.5rem}
+.section-inner{max-width:1100px;margin:0 auto}
+.eyebrow{font-size:.6rem;font-weight:600;letter-spacing:.35em;text-transform:uppercase;color:var(--gold);margin-bottom:.9rem}
+.section-title{font-family:var(--ff-d);font-size:clamp(2rem,4vw,3.2rem);font-weight:300;line-height:1.1;margin-bottom:2.5rem}
+.section-title em{font-style:italic;color:var(--gold)}
+.gold-rule{width:52px;height:2px;background:var(--gold);margin-bottom:2rem}
+
+/* ── ABOUT ── */
+#about{background:var(--white)}
+.about-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:5rem;align-items:center}
+.about-quote{font-family:var(--ff-d);font-size:clamp(1.5rem,2.5vw,2rem);font-style:italic;font-weight:300;line-height:1.55;color:var(--text);padding-left:1.8rem;border-left:3px solid var(--gold)}
+.about-body p{font-size:.88rem;line-height:1.9;color:var(--muted);font-weight:300;margin-bottom:1.1rem}
+.voice-row{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.8rem}
+.voice-tag{padding:.42rem 1rem;background:var(--gold-w);border-bottom:2px solid var(--gold);font-size:.62rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-dk)}
+
+/* ── AUDIENCE ── */
+#audience{background:var(--cream)}
+.aud-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-bottom:3rem}
+.aud-card{padding:2.2rem;border:1px solid var(--rule);background:var(--white);transition:border-color .3s,transform .3s}
+.aud-card:hover{border-color:var(--gold-p);transform:translateY(-4px)}
+.aud-icon{font-size:1.4rem;margin-bottom:.8rem}
+.aud-val{font-family:var(--ff-d);font-size:2.4rem;font-weight:600;color:var(--gold);line-height:1;margin-bottom:.3rem}
+.aud-desc{font-size:.7rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.geo-row{display:flex;gap:0}
+.geo{flex:1;padding:1.6rem;text-align:center;border:1px solid var(--rule);background:var(--white)}
+.geo-flag{font-size:1.8rem;margin-bottom:.4rem}
+.geo-name{font-size:.68rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-dk)}
+
+/* ── BRANDS ── */
+#brands{background:var(--gold-w);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.brands-grid{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:2rem}
+.brand-badge{padding:.8rem 2rem;border:1.5px solid var(--gold);background:var(--white);font-size:.72rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-dk);transition:background .2s,color .2s,border-color .2s}
+.brand-badge:hover{background:var(--gold);color:var(--white);border-color:var(--gold)}
+.brands-body{font-size:.88rem;line-height:1.85;color:var(--muted);font-weight:300;max-width:560px}
+
+/* ── RATES ── */
+#rates{background:var(--white)}
+.rates-note{background:var(--gold-w);border-left:3px solid var(--gold);padding:1rem 1.5rem;margin-bottom:2.5rem;font-size:.8rem;color:var(--muted);line-height:1.7}
+.rates-note strong{color:var(--gold-dk)}
+.rates-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.rate-card{background:var(--cream);border:1px solid var(--rule);padding:2rem;position:relative;transition:border-color .3s,transform .3s;overflow:hidden}
+.rate-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+.rate-card:hover::before{transform:scaleX(1)}
+.rate-card:hover{border-color:var(--gold-p);transform:translateY(-3px)}
+.rate-card.featured{background:var(--gold-w);border-color:var(--gold);grid-column:1/-1}
+.rate-card.featured::before{transform:scaleX(1)}
+.rate-type{font-size:.58rem;font-weight:600;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);margin-bottom:.5rem}
+.rate-name{font-family:var(--ff-d);font-size:1.4rem;font-weight:400;margin-bottom:.2rem;color:var(--text)}
+.rate-price{font-family:var(--ff-d);font-size:2rem;font-weight:600;color:var(--gold);line-height:1;margin-bottom:.2rem}
+.rate-note-sm{font-size:.63rem;color:var(--muted)}
+.rate-includes{list-style:none;margin-top:1.2rem}
+.rate-includes li{font-size:.75rem;color:var(--muted);padding:.3rem 0;border-bottom:1px solid var(--rule);display:flex;align-items:center;gap:.6rem}
+.rate-includes li::before{content:'◆';font-size:.35rem;color:var(--gold);flex-shrink:0}
+
+/* ── CONTACT ── */
+#contact{background:var(--cream)}
+.contact-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:5rem;align-items:start}
+.contact-info h3{font-family:var(--ff-d);font-size:1.6rem;font-weight:300;margin-bottom:1.5rem;line-height:1.3}
+.contact-info h3 em{font-style:italic;color:var(--gold)}
+.contact-email{display:inline-block;font-family:var(--ff-d);font-size:1.2rem;color:var(--gold);border-bottom:1px solid var(--gold-p);padding-bottom:.2rem;margin-bottom:2rem;transition:border-color .2s,color .2s}
+.contact-email:hover{color:var(--gold-b);border-color:var(--gold)}
+.social-list{display:flex;flex-direction:column;gap:.8rem}
+.social-item{display:flex;align-items:center;gap:1rem;font-size:.78rem;color:var(--muted);padding:.8rem 1rem;border:1px solid var(--rule);background:var(--white);transition:border-color .2s}
+.social-item:hover{border-color:var(--gold-p)}
+.social-platform{font-size:.58rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);min-width:80px}
+.contact-form{display:flex;flex-direction:column;gap:1rem}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.form-group{display:flex;flex-direction:column;gap:.4rem}
+.form-group label{font-size:.62rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-dk)}
+.form-group input,
+.form-group select,
+.form-group textarea{padding:.85rem 1rem;border:1px solid var(--rule);background:var(--white);font-family:var(--ff-b);font-size:.82rem;color:var(--text);outline:none;transition:border-color .2s;resize:none}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--gold)}
+.form-group select{cursor:pointer;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23A8822A' stroke-width='1.5' fill='none'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 1rem center;background-color:var(--white);padding-right:2.5rem}
+.form-submit{padding:.9rem;background:var(--gold);color:var(--white);font-family:var(--ff-b);font-size:.7rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;border:none;cursor:pointer;transition:background .2s,transform .2s;margin-top:.5rem}
+.form-submit:hover{background:var(--gold-b);transform:translateY(-2px)}
+.form-success{display:none;padding:1.2rem;background:var(--gold-w);border-left:3px solid var(--gold);font-size:.82rem;color:var(--gold-dk)}
+
+/* ── FOOTER ── */
+footer{background:var(--gold-w);border-top:2px solid var(--gold);padding:2rem 3.5rem;display:flex;align-items:center;justify-content:space-between}
+.footer-logo{font-family:var(--ff-d);font-size:1.1rem;font-style:italic;color:var(--gold)}
+.footer-note{font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+
+/* ── ANIMATIONS ── */
+@keyframes fadeUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.reveal-delay-1{transition-delay:.1s}.reveal-delay-2{transition-delay:.2s}
+.reveal-delay-3{transition-delay:.3s}.reveal-delay-4{transition-delay:.4s}
+.reveal-delay-5{transition-delay:.5s}
+
+/* ── RESPONSIVE ── */
+@media(max-width:900px){
+  nav{padding:1rem 1.5rem}
+  .nav-links,.nav-cta{display:none}
+  #hero{grid-template-columns:1fr;min-height:auto}
+  .hero-img-col{height:60vw}
+  .hero-text-col{padding:3rem 1.5rem}
+  #stats{grid-template-columns:repeat(3,1fr)}
+  section{padding:4rem 1.5rem}
+  .about-grid,.contact-grid{grid-template-columns:1fr;gap:2.5rem}
+  .aud-grid{grid-template-columns:1fr 1fr}
+  .rates-grid{grid-template-columns:1fr}
+  .rate-card.featured{grid-column:auto}
+  .form-row{grid-template-columns:1fr}
+  footer{flex-direction:column;gap:1rem;text-align:center;padding:2rem 1.5rem}
+  .gallery-card{width:220px;height:270px}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="nav">
+  <a class="nav-logo" href="#hero">Raesibe M.</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#audience">Audience</a></li>
+    <li><a href="#brands">Brands</a></li>
+    <li><a href="#rates">Rates</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a class="nav-cta" href="#contact">Book Me</a>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-img-col">
+    <img src="raesibe.jpg"
+         onerror="this.style.display='none'"
+         alt="Raesibe Precious Mamosebo"/>
+    <div class="hero-img-overlay"></div>
+  </div>
+  <div class="hero-text-col">
+    <div class="hero-eyebrow">Media Kit · 2026</div>
+    <h1 class="hero-name">Raesibe<em>Precious Mamosebo.</em></h1>
+    <div class="hero-subtitle">Lifestyle Content Creator · South Africa</div>
+    <div class="hero-pills">
+      <span class="pill">Food</span><span class="pill">Lifestyle</span>
+      <span class="pill">Family</span><span class="pill">Travel</span>
+      <span class="pill">Cars</span><span class="pill">Homes</span>
+    </div>
+    <div class="hero-voice">"Bold, Witty, Funny &amp; Eccentric"</div>
+    <div class="hero-btns">
+      <a class="btn-primary" href="#contact">Work With Me</a>
+      <a class="btn-outline" href="#rates">View Rates</a>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div id="stats">
+  <div class="stat reveal reveal-delay-1"><div class="stat-val">246.8k</div><div class="stat-lbl">TikTok</div></div>
+  <div class="stat reveal reveal-delay-2"><div class="stat-val">423k</div><div class="stat-lbl">Facebook</div></div>
+  <div class="stat reveal reveal-delay-3"><div class="stat-val">224k</div><div class="stat-lbl">Instagram</div></div>
+  <div class="stat reveal reveal-delay-4"><div class="stat-val">66.5k</div><div class="stat-lbl">X / Twitter</div></div>
+  <div class="stat reveal reveal-delay-5"><div class="stat-val">70%</div><div class="stat-lbl">Engagement</div></div>
+  <div class="stat reveal" style="transition-delay:.6s"><div class="stat-val">2M+</div><div class="stat-lbl">Monthly Reach</div></div>
+</div>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="gallery-header reveal">
+    <div class="eyebrow">Content Gallery</div>
+    <h2>A glimpse into her <em>world.</em></h2>
+  </div>
+
+  <!-- ROW 1 — left to right (duplicated for seamless loop) -->
+  <div class="marquee-wrap">
+    <div class="marquee-track ltr">
+      <!-- Original 5 -->
+      <div class="gallery-card"><img src="photo1.jpg" alt="Photo 1"/></div>
+      <div class="gallery-card"><img src="photo2.jpg" alt="Photo 2"/></div>
+      <div class="gallery-card"><img src="photo3.jpg" alt="Photo 3"/></div>
+      <div class="gallery-card"><img src="photo4.jpg" alt="Photo 4"/></div>
+      <div class="gallery-card"><img src="photo5.jpg" alt="Photo 5"/></div>
+      <!-- Duplicate for seamless loop -->
+      <div class="gallery-card"><img src="photo1.jpg" alt="Photo 1"/></div>
+      <div class="gallery-card"><img src="photo2.jpg" alt="Photo 2"/></div>
+      <div class="gallery-card"><img src="photo3.jpg" alt="Photo 3"/></div>
+      <div class="gallery-card"><img src="photo4.jpg" alt="Photo 4"/></div>
+      <div class="gallery-card"><img src="photo5.jpg" alt="Photo 5"/></div>
+    </div>
+
+    <!-- ROW 2 — right to left -->
+    <div class="marquee-track rtl">
+      <div class="gallery-card"><img src="photo5.jpg" alt="Photo 5"/></div>
+      <div class="gallery-card"><img src="photo4.jpg" alt="Photo 4"/></div>
+      <div class="gallery-card"><img src="photo3.jpg" alt="Photo 3"/></div>
+      <div class="gallery-card"><img src="photo2.jpg" alt="Photo 2"/></div>
+      <div class="gallery-card"><img src="photo1.jpg" alt="Photo 1"/></div>
+      <div class="gallery-card"><img src="photo5.jpg" alt="Photo 5"/></div>
+      <div class="gallery-card"><img src="photo4.jpg" alt="Photo 4"/></div>
+      <div class="gallery-card"><img src="photo3.jpg" alt="Photo 3"/></div>
+      <div class="gallery-card"><img src="photo2.jpg" alt="Photo 2"/></div>
+      <div class="gallery-card"><img src="photo1.jpg" alt="Photo 1"/></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-inner">
+    <div class="about-grid">
+      <div class="reveal">
+        <div class="eyebrow">Who I Am</div>
+        <div class="gold-rule"></div>
+        <blockquote class="about-quote">Authentic stories. Real connections. Content that actually moves people.</blockquote>
+      </div>
+      <div class="reveal" style="transition-delay:.15s">
+        <h2 class="section-title">Bold storytelling.<br><em>Genuine impact.</em></h2>
+        <p>I'm Raesibe Precious Mamosebo — a lifestyle content creator passionate about sharing authentic, relatable experiences from everyday life. My content spans food discoveries, family moments, travel adventures, car reviews, and property tours.</p>
+        <p>Through honest opinions and real-life experiences, I aim to inform, inspire, and connect with a diverse audience — showcasing the beauty of everyday living and the lifestyles that shape our communities.</p>
+        <div class="voice-row">
+          <span class="voice-tag">Bold</span><span class="voice-tag">Witty</span>
+          <span class="voice-tag">Funny</span><span class="voice-tag">Eccentric</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AUDIENCE -->
+<section id="audience">
+  <div class="section-inner">
+    <div class="reveal"><div class="eyebrow">Audience Insights</div></div>
+    <h2 class="section-title reveal" style="transition-delay:.1s">People who <em>genuinely</em> engage.</h2>
+    <div class="aud-grid">
+      <div class="aud-card reveal reveal-delay-1"><div class="aud-icon">📊</div><div class="aud-val">70%</div><div class="aud-desc">Engagement Rate</div></div>
+      <div class="aud-card reveal reveal-delay-2"><div class="aud-icon">👁️</div><div class="aud-val">2M+</div><div class="aud-desc">Monthly Impressions</div></div>
+      <div class="aud-card reveal reveal-delay-3"><div class="aud-icon">👩</div><div class="aud-val">78%</div><div class="aud-desc">Female Audience</div></div>
+    </div>
+    <div class="reveal" style="transition-delay:.2s">
+      <p style="font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:1rem">Primary Age Group · 21–36 · Top Locations</p>
+      <div class="geo-row">
+        <div class="geo"><div class="geo-flag">🇿🇦</div><div class="geo-name">South Africa</div></div>
+        <div class="geo"><div class="geo-flag">🇧🇼</div><div class="geo-name">Botswana</div></div>
+        <div class="geo"><div class="geo-flag">🇸🇿</div><div class="geo-name">Eswatini</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BRANDS -->
+<section id="brands">
+  <div class="section-inner">
+    <div class="reveal"><div class="eyebrow">Collaborations</div></div>
+    <h2 class="section-title reveal" style="transition-delay:.1s">Brands I've <em>worked with.</em></h2>
+    <div class="brands-grid reveal" style="transition-delay:.2s">
+      <div class="brand-badge">Lotto SA</div>
+      <div class="brand-badge">Heineken</div>
+      <div class="brand-badge">Mamelodi Sundowns FC</div>
+      <div class="brand-badge">KOO</div>
+      <div class="brand-badge">Samsung</div>
+      <div class="brand-badge">Roccomamas</div>
+    </div>
+    <p class="brands-body reveal" style="transition-delay:.3s">My audience is deeply engaged, predominantly female (78%), aged 21–36, and concentrated in Southern Africa's key consumer markets. A highly targeted, brand-ready community that trusts my voice. Interested in being the next brand I champion? Let's talk.</p>
+  </div>
+</section>
+
+<!-- RATES -->
+<section id="rates">
+  <div class="section-inner">
+    <div class="reveal"><div class="eyebrow">Services &amp; Rates</div></div>
+    <h2 class="section-title reveal" style="transition-delay:.1s">Let's make something <em>great.</em></h2>
+    <div class="rates-note reveal" style="transition-delay:.15s"><strong>Note:</strong> All rates are starting points. Final pricing depends on deliverables, usage rights, and campaign scope. Get in touch to discuss your brief.</div>
+    <div class="rates-grid">
+      <div class="rate-card reveal reveal-delay-1">
+        <div class="rate-type">Static Content</div>
+        <div class="rate-name">Single Post</div>
+        <div class="rate-price">R2,500 – R4,000</div>
+        <div class="rate-note-sm">Instagram / Facebook / X</div>
+        <ul class="rate-includes">
+          <li>1 × branded static post</li>
+          <li>Caption copywriting included</li>
+          <li>1 revision round · 48hr turnaround</li>
+        </ul>
+      </div>
+      <div class="rate-card reveal reveal-delay-2">
+        <div class="rate-type">Short-Form Video</div>
+        <div class="rate-name">Reel / TikTok</div>
+        <div class="rate-price">R5,000 – R8,000</div>
+        <div class="rate-note-sm">TikTok / Instagram Reels</div>
+        <ul class="rate-includes">
+          <li>1 × short-form video (15–60s)</li>
+          <li>Scripting &amp; on-camera delivery</li>
+          <li>Editing, captions · 3–5 day turnaround</li>
+        </ul>
+      </div>
+      <div class="rate-card featured reveal" style="transition-delay:.3s">
+        <div class="rate-type">Full Campaign</div>
+        <div class="rate-name">Multi-Platform Package</div>
+        <div class="rate-price">R12,000 – R18,000</div>
+        <div class="rate-note-sm">Cross-platform · 4+ deliverables</div>
+        <ul class="rate-includes">
+          <li>Post + Story + Reel across 2–3 platforms</li>
+          <li>Full creative brief collaboration</li>
+          <li>Performance insights after 7 days</li>
+          <li>Organic usage rights included</li>
+        </ul>
+      </div>
+      <div class="rate-card reveal reveal-delay-4">
+        <div class="rate-type">Ongoing Partnership</div>
+        <div class="rate-name">Monthly Retainer</div>
+        <div class="rate-price">R20,000+</div>
+        <div class="rate-note-sm">4+ posts/month · custom scope</div>
+        <ul class="rate-includes">
+          <li>Dedicated brand ambassador role</li>
+          <li>Priority scheduling</li>
+          <li>Monthly content calendar</li>
+        </ul>
+      </div>
+      <div class="rate-card reveal reveal-delay-5">
+        <div class="rate-type">Policy</div>
+        <div class="rate-name">Booking Terms</div>
+        <div class="rate-price" style="font-size:1.4rem">50% Deposit</div>
+        <div class="rate-note-sm">Required to confirm booking</div>
+        <ul class="rate-includes">
+          <li>50% upfront to confirm</li>
+          <li>Balance on delivery / posting</li>
+          <li>Paid media usage rights quoted separately</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-inner">
+    <div class="reveal"><div class="eyebrow">Get In Touch</div></div>
+    <div class="contact-grid">
+      <div class="reveal" style="transition-delay:.1s">
+        <h3><em>Ready to collaborate?</em></h3>
+        <a class="contact-email" href="mailto:raesibemamosebo@gmail.com">raesibemamosebo@gmail.com</a>
+        <div class="social-list">
+          <div class="social-item"><span class="social-platform">TikTok</span><span>@raesibemamosebo · 246.8k</span></div>
+          <div class="social-item"><span class="social-platform">Instagram</span><span>@raesibe___mamosebo · 224k</span></div>
+          <div class="social-item"><span class="social-platform">Facebook</span><span>@raesibepreciousmamosebo · 423k</span></div>
+          <div class="social-item"><span class="social-platform">X / Twitter</span><span>@raesibemamosebo · 66.5k</span></div>
+        </div>
+      </div>
+      <div class="reveal" style="transition-delay:.2s">
+        <form class="contact-form" id="contactForm"
+              action="https://formspree.io/f/mqeozdbo"
+              method="POST">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">First Name</label>
+              <input type="text" id="fname" name="first_name" placeholder="Your first name" required/>
+            </div>
+            <div class="form-group">
+              <label for="lname">Last Name</label>
+              <input type="text" id="lname" name="last_name" placeholder="Your last name" required/>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required/>
+          </div>
+          <div class="form-group">
+            <label for="brand">Brand / Company</label>
+            <input type="text" id="brand" name="brand" placeholder="Your brand name" required/>
+          </div>
+          <div class="form-group">
+            <label for="service">Service Interested In</label>
+            <select id="service" name="service" required>
+              <option value="" disabled selected>Select a service…</option>
+              <option>Single Post (R2,500 – R4,000)</option>
+              <option>Reel / TikTok Video (R5,000 – R8,000)</option>
+              <option>Multi-Platform Package (R12,000 – R18,000)</option>
+              <option>Monthly Retainer (R20,000+)</option>
+              <option>Other / Custom Brief</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Tell Me About Your Campaign</label>
+            <textarea id="message" name="message" rows="4" placeholder="What are you looking to achieve? Dates, budget, goals…" required></textarea>
+          </div>
+          <input type="text" name="_gotcha" style="display:none"/>
+          <input type="hidden" name="_next" value="?submitted=true"/>
+          <button type="submit" class="form-submit" id="submitBtn">Send Enquiry</button>
+          <div class="form-success" id="formSuccess">✦ &nbsp;Thank you! Your enquiry has been received. Raesibe will get back to you within 24 hours.</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">Raesibe Precious Mamosebo</div>
+  <div class="footer-note">© 2026 · Lifestyle Content Creator · South Africa</div>
+</footer>
+
+<script>
+// Scroll reveal
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => { if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)} });
+},{threshold:0.1});
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+// Stats reveal
+const statsObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if(e.isIntersecting){
+      document.querySelectorAll('.stat').forEach((s,i) => {
+        setTimeout(() => { s.style.opacity='1';s.style.transform='none';s.style.transition='opacity .6s ease, transform .6s ease' }, i*80);
+      });
+      statsObs.disconnect();
+    }
+  });
+},{threshold:0.2});
+statsObs.observe(document.getElementById('stats'));
+
+// Nav scroll
+window.addEventListener('scroll', () => {
+  document.getElementById('nav').classList.toggle('scrolled', window.scrollY > 60);
+});
+
+// Formspree success detection
+if(window.location.search.includes('submitted=true')){
+  const success = document.getElementById('formSuccess');
+  const btn = document.getElementById('submitBtn');
+  if(success && btn){
+    btn.style.display='none';
+    success.style.display='block';
+    setTimeout(() => document.getElementById('contact').scrollIntoView({behavior:'smooth'}), 300);
+  }
+}
+</script>
+</body>
+</html>
